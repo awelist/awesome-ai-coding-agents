@@ -64,6 +64,7 @@ Core components and tooling required to build, run, and scale AI coding agents.
 - [Ray](https://github.com/ray-project/ray) — Distributed execution framework for scaling AI workloads.
 - [Modal](https://modal.com) — Serverless infrastructure for AI workloads and agents.
 - [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) — AI control plane for governing access to MCP servers and Skills across coding agents, with policy enforcement and auditability.
+- [Sandscale](https://sandscale.dev) — Hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 
 ## Testing & Evaluation
 

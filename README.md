@@ -64,6 +64,7 @@ Core components and tooling required to build, run, and scale AI coding agents.
 - [Ray](https://github.com/ray-project/ray) — Distributed execution framework for scaling AI workloads.
 - [Modal](https://modal.com) — Serverless infrastructure for AI workloads and agents.
 - [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) — AI control plane for governing access to MCP servers and Skills across coding agents, with policy enforcement and auditability.
+- [Dingtu](https://github.com/guowei-3399/dingtu-client) — Open-source (MIT) multi-account & isolated multi-instance desktop/Android workbench for Claude Code (`CLAUDE_CONFIG_DIR`), Codex CLI (`CODEX_HOME`), Gemini CLI, Grok CLI, and Cursor (`--user-data-dir`), with atomic switching and OS keychain secret storage.
 
 ## Testing & Evaluation
 

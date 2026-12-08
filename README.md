@@ -41,6 +41,7 @@ End-to-end systems focused on autonomous or semi-autonomous coding, task executi
 - [SWE-agent](https://github.com/princeton-nlp/SWE-agent) — Language model agent for fixing issues in real GitHub repositories.
 - [GPT Engineer](https://github.com/AntonOsika/gpt-engineer) — Generates entire codebases from prompts with iterative refinement.
 - [Smol Developer](https://github.com/smol-ai/developer) — Minimal agent framework for generating and refining software projects.
+- [Fikra Code](https://github.com/Fikra-API/fikra-code) — Terminal coding agent for macOS, Linux and Windows with every model in one plan; tag `@fikra` on a GitHub issue to run it in your repo.
 - [MetaGPT](https://github.com/geekan/MetaGPT) — Multi-agent software company simulation for structured code generation.
 - [AgentCoder](https://github.com/agentcoder/AgentCoder) — Multi-agent coding system with planning, coding, and testing roles.
 

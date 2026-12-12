@@ -43,6 +43,7 @@ End-to-end systems focused on autonomous or semi-autonomous coding, task executi
 - [Smol Developer](https://github.com/smol-ai/developer) — Minimal agent framework for generating and refining software projects.
 - [MetaGPT](https://github.com/geekan/MetaGPT) — Multi-agent software company simulation for structured code generation.
 - [AgentCoder](https://github.com/agentcoder/AgentCoder) — Multi-agent coding system with planning, coding, and testing roles.
+- [Orkas](https://github.com/Orkas-AI/Orkas) — Local-first desktop workspace for organizing software tasks and running installed coding agents such as Claude Code, Codex, and OpenCode in the project folder.
 
 ## IDE Integrations
 

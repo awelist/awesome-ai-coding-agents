@@ -66,6 +66,7 @@ Core components and tooling required to build, run, and scale AI coding agents.
 - [Ray](https://github.com/ray-project/ray) — Distributed execution framework for scaling AI workloads.
 - [Modal](https://modal.com) — Serverless infrastructure for AI workloads and agents.
 - [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) — AI control plane for governing access to MCP servers and Skills across coding agents, with policy enforcement and auditability.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 
 ## Testing & Evaluation
 

@@ -76,6 +76,7 @@ Tools and frameworks for validating agent performance, reliability, and correctn
 - [DeepEval](https://github.com/confident-ai/deepeval) — Evaluation framework for LLM systems and agents.
 - [HELM](https://github.com/stanford-crfm/helm) — Benchmarking framework for evaluating language models.
 - [Ragas](https://github.com/explodinggradients/ragas) — Evaluation toolkit for RAG systems and agent outputs.
+- [Unsaid](https://github.com/pzzaworks/unsaid) — Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
 
 ## Datasets & Benchmarks
 

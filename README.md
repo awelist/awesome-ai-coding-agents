@@ -73,6 +73,7 @@ Tools and frameworks for validating agent performance, reliability, and correctn
 
 - [LangSmith](https://smith.langchain.com) — Observability and evaluation platform for LLM applications and agents.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Tool for testing and evaluating LLM prompts and outputs.
+- [Byheart](https://github.com/pzzaworks/byheart) — Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.
 - [DeepEval](https://github.com/confident-ai/deepeval) — Evaluation framework for LLM systems and agents.
 - [HELM](https://github.com/stanford-crfm/helm) — Benchmarking framework for evaluating language models.
 - [Ragas](https://github.com/explodinggradients/ragas) — Evaluation toolkit for RAG systems and agent outputs.

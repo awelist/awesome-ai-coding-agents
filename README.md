@@ -66,6 +66,7 @@ Core components and tooling required to build, run, and scale AI coding agents.
 - [Ray](https://github.com/ray-project/ray) — Distributed execution framework for scaling AI workloads.
 - [Modal](https://modal.com) — Serverless infrastructure for AI workloads and agents.
 - [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) — AI control plane for governing access to MCP servers and Skills across coding agents, with policy enforcement and auditability.
+- [QCode](https://qcode.cc) — Independent API service for AI coding agents such as Claude Code and Codex CLI, with one key for Anthropic Messages and OpenAI-compatible endpoints.
 
 ## Testing & Evaluation
 

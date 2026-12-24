@@ -66,6 +66,7 @@ Core components and tooling required to build, run, and scale AI coding agents.
 - [Ray](https://github.com/ray-project/ray) — Distributed execution framework for scaling AI workloads.
 - [Modal](https://modal.com) — Serverless infrastructure for AI workloads and agents.
 - [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) — AI control plane for governing access to MCP servers and Skills across coding agents, with policy enforcement and auditability.
+- [MartLLM](https://martllm.com) — OpenAI-compatible marketplace API for coding agents: one key across 1,462 models, with a per-request quote before billing and a keyless MCP endpoint for pricing checks.
 
 ## Testing & Evaluation
 

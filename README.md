@@ -71,6 +71,7 @@ Core components and tooling required to build, run, and scale AI coding agents.
 
 Tools and frameworks for validating agent performance, reliability, and correctness.
 
+- [agent-preflight](https://github.com/kestrelq6nb/agent-preflight) — Fail-loud preflight validator for coding-agent instruction files and context inputs.
 - [LangSmith](https://smith.langchain.com) — Observability and evaluation platform for LLM applications and agents.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Tool for testing and evaluating LLM prompts and outputs.
 - [DeepEval](https://github.com/confident-ai/deepeval) — Evaluation framework for LLM systems and agents.

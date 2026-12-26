@@ -45,6 +45,7 @@ End-to-end systems focused on autonomous or semi-autonomous coding, task executi
 - [AgentCoder](https://github.com/agentcoder/AgentCoder) — Multi-agent coding system with planning, coding, and testing roles.
 - [Orkas](https://github.com/Orkas-AI/Orkas) — Local-first desktop workspace for organizing software tasks and running installed coding agents such as Claude Code, Codex, and OpenCode in the project folder.
 - [ProPR](https://propr.dev/) — Self-hosted software factory that runs coding agents in parallel with a Docker container and Git worktree per task, then opens pull requests from labeled GitHub issues.
+- [Nema OS](https://nema.build/) — Operating system for AI coding agents that keeps Claude Code on plan across long builds and leaves working code intact.
 
 ## IDE Integrations
 

@@ -62,6 +62,7 @@ Core components and tooling required to build, run, and scale AI coding agents.
 - [OpenAI API](https://platform.openai.com/) — API for accessing advanced language models and tool use capabilities.
 - [vLLM](https://github.com/vllm-project/vllm) — High-performance inference engine for LLMs.
 - [Ollama](https://github.com/ollama/ollama) — Local model runtime for running LLMs on personal machines.
+- [QuoteMem](https://github.com/QuoteMem/QuoteMem) — Local memory service for coding agents that preserves the source quotation and earlier versions of each memory.
 - [Ray](https://github.com/ray-project/ray) — Distributed execution framework for scaling AI workloads.
 - [Modal](https://modal.com) — Serverless infrastructure for AI workloads and agents.
 - [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) — AI control plane for governing access to MCP servers and Skills across coding agents, with policy enforcement and auditability.

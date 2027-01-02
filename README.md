@@ -45,6 +45,7 @@ End-to-end systems focused on autonomous or semi-autonomous coding, task executi
 - [Orkas](https://github.com/Orkas-AI/Orkas) — Local-first desktop workspace for organizing software tasks and running installed coding agents such as Claude Code, Codex, and OpenCode in the project folder.
 - [ProPR](https://propr.dev/) — Self-hosted software factory that runs coding agents in parallel with a Docker container and Git worktree per task, then opens pull requests from labeled GitHub issues.
 - [HarnessMap](https://harnessmap.dev/) – Directory and comparison resource for AI coding agents, CLI harnesses, MCP servers, and agent skills, with compatibility matrices, pricing, and project status tracking.
+- [Forge Harness](https://github.com/andreglegg/forge) – TypeScript terminal coding agent for local and smaller language models with approval-gated edits, command execution, and test-based completion checks.
 
 ## IDE Integrations
 
